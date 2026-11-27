@@ -6,7 +6,7 @@
 
 ## 開発状況
 
-基本仕様の策定および Qiita 表示検証の段階です。CLI は未実装です。
+Qiita 向け基本表示仕様は確定済みです。基本仕様全体の整合性レビュー・凍結、残存表示検証、CLI の実装は今後の工程です。
 
 - [基本仕様書](docs/basic-spec.md)
 - [Qiita 表示検証](docs/verification/qiita.md)
