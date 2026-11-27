@@ -10,7 +10,7 @@
 
 - [基本仕様書](docs/basic-spec.md)
 - [Qiita 表示検証](docs/verification/qiita.md)
-- [Qiita 装飾比較用検証原稿](examples/qiita-preview-round5.md)（変更前の同時発言を含む検証資料）
+- [Qiita 五段階サイズ混在検証原稿](examples/qiita-preview-round7.md)
 
 ## 記述例
 
@@ -34,6 +34,8 @@
 1 ブロックに一人のキャラクターを表示します。同時発言は扱わず、複数人の掛け合いは連続するブロックで表現します。
 
 標準画像サイズは `md`（48px）。記事の `display.icon_size` と、発言ごとの `size` で `xs`（32px）、`sm`（40px）、`md`（48px）、`lg`（56px）、`xl`（64px）を指定できます。表情とサイズは独立しており、省略した場合は記事の既定値が適用されます。
+
+Qiita では画像と太字の名前を上段に表示し、本文は全幅で表示します。キャラクター別のカラー設定や追加装飾は不要です。
 
 ## 方針
 
