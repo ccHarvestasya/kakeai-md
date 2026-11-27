@@ -10,7 +10,7 @@
 
 - [基本仕様書](docs/basic-spec.md)
 - [Qiita 表示検証](docs/verification/qiita.md)
-- [Qiita 貼り付け用検証原稿](examples/qiita-preview.md)
+- [Qiita 装飾比較用検証原稿](examples/qiita-preview-round5.md)（変更前の同時発言を含む検証資料）
 
 ## 記述例
 
@@ -23,10 +23,15 @@
 準備できたよ！
 :::
 
-:::talk left=alice:surprised right=bob:surprised
+:::talk left=alice:surprised
 えっ！？
 :::
+
+:::talk right=bob:confused speaker=none
+:::
 ```
+
+1 ブロックに一人のキャラクターを表示します。同時発言は扱わず、複数人の掛け合いは連続するブロックで表現します。
 
 ## 方針
 
