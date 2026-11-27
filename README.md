@@ -23,15 +23,17 @@
 準備できたよ！
 :::
 
-:::talk left=alice:surprised
+:::talk left=alice:surprised size=xl
 えっ！？
 :::
 
-:::talk right=bob:confused speaker=none
+:::talk right=bob:confused speaker=none size=sm
 :::
 ```
 
 1 ブロックに一人のキャラクターを表示します。同時発言は扱わず、複数人の掛け合いは連続するブロックで表現します。
+
+標準画像サイズは `md`（48px）。記事の `display.icon_size` と、発言ごとの `size` で `xs`（32px）、`sm`（40px）、`md`（48px）、`lg`（56px）、`xl`（64px）を指定できます。表情とサイズは独立しており、省略した場合は記事の既定値が適用されます。
 
 ## 方針
 
